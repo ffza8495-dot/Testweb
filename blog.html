@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مدونة السيارات - AutoMarket Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+        /* ==================================================================
+           إعدادات عامة (1-80)
+           ================================================================== */
+        :root {
+            --primary: #e74c3c;
+            --primary-dark: #c0392b;
+            --dark: #1a1a2e;
+            --light: #f0f2f5;
+            --white: #ffffff;
+            --shadow: 0 10px 40px rgba(0,0,0,0.08);
+            --radius: 16px;
+            --radius-sm: 10px;
+            --transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --font: 'Tajawal', sans-serif;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: var(--font); }
+        
+        body {
+            background: var(--light);
+            color: var(--dark);
+            font-family: var(--font);
+            transition: background 0.5s, color 0.5s;
+        }
+        
+        body.dark-mode {
+            --light: #0d0d1a;
+            --dark: #e8e8f0;
+            background: #0d0d1a;
+            color: #e8e8f0;
+        }
+        
+        body.dark-mode .blog-card { background: #1a1a3a; }
+        body.dark-mode .navbar { background: linear-gradient(135deg, #0a0a18, #1a1a3e); }
+        body.dark-mode .footer { background: #0a0a18; }
+        
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+        
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: var(--light); }
+        ::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 10px; }
+        
+        /* ==================================================================
+           شريط التنقل (81-180)
+           ================================================================== */
+        .navbar {
+            background: linear-gradient(135deg, var(--dark), #16213e);
+            padding: 12px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+            flex-wrap: wrap;
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #fff;
+            font-size: 26px;
+            font-weight: 900;
+            text-decoration: none;
+        }
+        
+        .logo i { color: var(--primary); animation: pulse 2s infinite; }
+        .logo span { color: var(--primary); }
+        
+        @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        
+        .nav-links {
+            display: flex;
+            list-style
